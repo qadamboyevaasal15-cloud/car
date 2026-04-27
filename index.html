@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoShop - Avtomobil Savdo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo"><i class="fas fa-car"></i> Auto<span>Shop</span></h1>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Bosh</a></li>
+                    <li><a href="#catalog">Katalog</a></li>
+                    <li><a href="#services">Xizmatlar</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+                <a href="#catalog" class="btn-primary">Xarid qilish</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Orzuvingizdagi Avtomobil!</h1>
+            <p>Eng yaxshi narxlar, kafolat va ishonchli xizmat. Biz bilan orzuingizdagi mashinani toping!</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="features">
+            <div class="feature-card">
+                <i class="fas fa-certificate"></i>
+                <h3>Kafolat</h3>
+                <p>3 yil kafolat</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-tools"></i>
+                <h3>Servis</h3>
+                <p>Bepul texnik xizmat</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-hand-holding-usd"></i>
+                <h3>To'lov</h3>
+                <p>Oddiy to'lov rejasi</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-truck"></i>
+                <h3>Yetkazish</h3>
+                <p>Bepul yetkazish</p>
+            </div>
+        </section>
+
+        <section class="catalog" id="catalog">
+            <h2 class="section-title">Katalog</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Hammasi</button>
+                <button class="filter-btn" data-filter="sedan">Sedan</button>
+                <button class="filter-btn" data-filter="suv">SUV</button>
+                <button class="filter-btn" data-filter="electric">Elektr</button>
+            </div>
+            <div class="car-grid" id="carGrid"></div>
+        </section>
+
+        <section class="brands">
+            <h2 class="section-title">Brendlar</h2>
+            <div class="brand-logos">
+                <div class="brand">Toyota</div>
+                <div class="brand">Honda</div>
+                <div class="brand">BMW</div>
+                <div class="brand">Mercedes</div>
+                <div class="brand">Tesla</div>
+                <div class="brand">Hyundai</div>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <h2 class="section-title">Xizmatlar</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-car"></i>
+                    <h3>Avtomobil sotish</h3>
+                    <p>Yangi va ishlatilgan avtomobillar</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-exchange-alt"></i>
+                    <h3>Ayirboshlash</h3>
+                    <p>Eski mashinani yangisiga</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-wrench"></i>
+                    <h3>Ta'mirlash</h3>
+                    <p>Professionalta'mir xizmati</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Sug'urta</h3>
+                    <p>Ishonchli sug'urta xizmati</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <h2 class="section-title">Mijozlar fikrlari</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>" juda yaxshi xizmat! Mashinani tez yetkazib berishdi."</p>
+                    <h4>Ali Valiyev</h4>
+                    <span>⭐⭐⭐⭐⭐</span>
+                </div>
+                <div class="testimonial">
+                    <p>" Narxlar juda raqobatli, maslahat berishdi ham."</p>
+                    <h4>Bobur Rahmonov</h4>
+                    <span>⭐⭐⭐⭐⭐</span>
+                </div>
+                <div class="testimonial">
+                    <p>" Eng yaxshi salon! Tavsiya qilaman."</p>
+                    <h4>Dilshod Akramov</h4>
+                    <span>⭐⭐⭐⭐⭐</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Bog'lanish</h2>
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Ismingiz" required>
+                <input type="tel" placeholder="Telefon raqamingiz" required>
+                <textarea placeholder="Xabar matni" rows="4" required></textarea>
+                <button type="submit" class="btn-contact">Yuborish</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3><i class="fas fa-car"></i> Auto<span>Shop</span></h3>
+                    <p>Eng yaxshi avtomobil saloni!</p>
+                </div>
+                <div>
+                    <h4>Aloqa</h4>
+                    <p><i class="fas fa-phone"></i> +998 90 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@autoshop.uz</p>
+                    <p><i class="fas fa-map-marker"></i> Toshkent, Chilonzor</p>
+                </div>
+                <div>
+                    <h4>Ish vaqti</h4>
+                    <p>Dush-Shan: 09:00 - 20:00</p>
+                    <p>Yak: 10:00 - 18:00</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
